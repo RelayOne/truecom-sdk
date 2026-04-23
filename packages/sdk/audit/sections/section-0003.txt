@@ -1,0 +1,3 @@
+./src/primitives.test.ts
+./src/primitives.ts
+./src/registry.ts

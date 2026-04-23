@@ -1,0 +1,5 @@
+./tests/identity.test.ts
+./tests/integration/a2a-integration.test.ts
+./tests/integration/circuit-breaker-integration.test.ts
+./tests/integration/langchain-integration.test.ts
+./tests/integration/mcp-integration.test.ts

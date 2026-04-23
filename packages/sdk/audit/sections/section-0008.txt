@@ -1,0 +1,3 @@
+./tests/integration/sdk-integration.test.ts
+./tests/pay.test.ts
+./tests/registry-client.test.ts

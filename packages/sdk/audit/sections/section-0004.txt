@@ -1,0 +1,4 @@
+./src/reputation.ts
+./src/schemas.ts
+./src/tap.ts
+./tests/audit-chain.test.ts

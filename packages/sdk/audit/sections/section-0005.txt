@@ -1,0 +1,3 @@
+./tests/audit.test.ts
+./tests/circuit-breaker.test.ts
+./tests/dpop.test.ts
